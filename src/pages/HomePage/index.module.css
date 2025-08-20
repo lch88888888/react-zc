@@ -1,0 +1,14 @@
+.homePage {
+  background-image: url('https://placehold.co/600x400');
+  /* 替换为实际背景图片路径 */
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  filter: brightness(20);
+  /* 调整背景图片亮度 */
+}
